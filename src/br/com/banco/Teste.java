@@ -15,17 +15,14 @@ public class Teste {
     public static void main(String[] args) {
 
         //objeto Conta em memoria
-        Conta cc = new Conta();
-        cc.depositar(50);
-        cc.setAgencia(100);
-        cc.setNumero(123);
 
-        cc.depositar(1000);
-        System.out.println(cc.getSaldo());
+        Conta conta = new Conta(123,321,1000);
+        ContaCorrente cc = new ContaCorrente(10, 10, 2000);
 
-        Conta poupanca = new Conta(111, 222, 10000);
+        ContaCorrente c1 = (ContaCorrente) cc;
 
-        poupanca.sacar(50);
-        System.out.println(poupanca.getSaldo());
+        if(conta instanceof ContaCorrente){
+            ContaCorrente c2 = (ContaCorrente) conta;
+        }
     }
 }

@@ -61,7 +61,6 @@ public class Conta implements Serializable {
     /**
      * Construtor padrão da classe Conta.
      */
-    public Conta() {}
 
     /**
      * Construtor com parâmetros para inicializar a conta.
